@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-12-01T21:47:25+08:00",
-  "total_days": 60,
-  "total_items": 57990,
+  "updated_at": "2026-12-02T17:58:57+08:00",
+  "total_days": 61,
+  "total_items": 58656,
   "days": [
+    {
+      "date": "2026-12-02",
+      "rounds": [
+        "20:00"
+      ],
+      "counts": {
+        "mobile": 100,
+        "tianjin": 56,
+        "domestic": 90,
+        "geopolitics": 80,
+        "conflict": 110,
+        "tech": 100,
+        "oddities": 40,
+        "buzz": 90
+      },
+      "total": 666,
+      "updated_at": "2026-12-02T17:58:56+08:00"
+    },
     {
       "date": "2026-12-01",
       "rounds": [
