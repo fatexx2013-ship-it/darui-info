@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-16T18:52:55+08:00",
-  "date": "2026-12-16",
-  "round": "20:00",
+  "generated_at": "2026-12-17T04:43:14+08:00",
+  "date": "2026-12-17",
+  "round": "08:00",
   "sources_total": 39,
-  "sources_ok": 34,
-  "sources_failed": 5,
-  "items_total": 1212,
-  "items_new_this_round": 598,
+  "sources_ok": 36,
+  "sources_failed": 3,
+  "items_total": 627,
+  "items_new_this_round": 629,
   "counts": {
-    "mobile": 191,
-    "tianjin": 105,
-    "domestic": 152,
-    "geopolitics": 149,
-    "conflict": 154,
-    "tech": 158,
-    "oddities": 56,
-    "buzz": 247
+    "mobile": 82,
+    "tianjin": 57,
+    "domestic": 69,
+    "geopolitics": 80,
+    "conflict": 109,
+    "tech": 100,
+    "oddities": 40,
+    "buzz": 90
   },
   "translation": {
-    "skip": 2,
-    "hit": 5,
-    "ok": 590,
+    "skip": 1,
+    "hit": 4,
+    "ok": 544,
     "fail": 0,
     "items": 200,
-    "limit_skipped": 57,
+    "limit_skipped": 75,
     "translation_failures": 0
   },
   "sources": [
@@ -33,8 +33,8 @@
       "type": "rss",
       "url": "https://www.ithome.com/rss/",
       "status": "ok",
-      "count": 25,
-      "elapsed": 1.26
+      "count": 19,
+      "elapsed": 0.72
     },
     {
       "name": "雷科技",
@@ -42,8 +42,8 @@
       "type": "rss",
       "url": "https://www.leikeji.com/rss",
       "status": "ok",
-      "count": 6,
-      "elapsed": 1.72
+      "count": 4,
+      "elapsed": 1.1
     },
     {
       "name": "cnBeta",
@@ -52,7 +52,7 @@
       "url": "https://www.cnbeta.com.tw/backend.php",
       "status": "ok",
       "count": 15,
-      "elapsed": 5.93
+      "elapsed": 4.87
     },
     {
       "name": "9to5Google",
@@ -61,7 +61,7 @@
       "url": "https://9to5google.com/feed/",
       "status": "ok",
       "count": 15,
-      "elapsed": 38.44
+      "elapsed": 116.13
     },
     {
       "name": "手机中国",
@@ -70,7 +70,7 @@
       "url": "https://www.cnmo.com/rss/news.xml",
       "status": "failed",
       "count": 0,
-      "elapsed": 5.23,
+      "elapsed": 4.71,
       "message": "RemoteDisconnected: Remote end closed connection without response"
     },
     {
@@ -79,8 +79,8 @@
       "type": "rss",
       "url": "https://www.gsmarena.com/rss-news-reviews.php3",
       "status": "ok",
-      "count": 15,
-      "elapsed": 86.11
+      "count": 14,
+      "elapsed": 103.63
     },
     {
       "name": "XDA Developers",
@@ -89,7 +89,7 @@
       "url": "https://www.xda-developers.com/feed/",
       "status": "ok",
       "count": 0,
-      "elapsed": 0.45
+      "elapsed": 0.21
     },
     {
       "name": "Google News·手机新机",
@@ -98,7 +98,7 @@
       "url": "https://news.google.com/rss/search?q=%E6%96%B0%E6%9C%BA%20%E5%8F%91%E5%B8%83&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "status": "ok",
       "count": 15,
-      "elapsed": 0.53
+      "elapsed": 0.45
     },
     {
       "name": "Google News·天津",
@@ -107,7 +107,7 @@
       "url": "https://news.google.com/rss/search?q=%E5%A4%A9%E6%B4%A5&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "status": "ok",
       "count": 25,
-      "elapsed": 0.41
+      "elapsed": 0.5
     },
     {
       "name": "Google News·天津民生",
@@ -116,7 +116,7 @@
       "url": "https://news.google.com/rss/search?q=%E5%A4%A9%E6%B4%A5%20%E6%B0%91%E7%94%9F&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "status": "ok",
       "count": 20,
-      "elapsed": 2.32
+      "elapsed": 0.4
     },
     {
       "name": "Bing News·天津",
@@ -125,7 +125,7 @@
       "url": "https://www.bing.com/news/search?q=%E5%A4%A9%E6%B4%A5&format=RSS",
       "status": "ok",
       "count": 12,
-      "elapsed": 0.24
+      "elapsed": 0.22
     },
     {
       "name": "中国新闻网·滚动",
@@ -134,7 +134,7 @@
       "url": "https://www.chinanews.com.cn/rss/scroll-news.xml",
       "status": "ok",
       "count": 20,
-      "elapsed": 0.53
+      "elapsed": 0.88
     },
     {
       "name": "界面新闻",
@@ -143,7 +143,7 @@
       "url": "https://a.jiemian.com/index.php?m=article&a=rss",
       "status": "ok",
       "count": 20,
-      "elapsed": 0.96
+      "elapsed": 1.47
     },
     {
       "name": "人民网·时政",
@@ -152,7 +152,7 @@
       "url": "http://www.people.com.cn/rss/politics.xml",
       "status": "ok",
       "count": 20,
-      "elapsed": 0.76
+      "elapsed": 0.69
     },
     {
       "name": "极客公园",
@@ -161,7 +161,7 @@
       "url": "https://www.geekpark.net/rss",
       "status": "failed",
       "count": 0,
-      "elapsed": 6.46,
+      "elapsed": 8.53,
       "message": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
@@ -171,7 +171,7 @@
       "url": "https://sspai.com/feed",
       "status": "ok",
       "count": 10,
-      "elapsed": 1.33
+      "elapsed": 1.41
     },
     {
       "name": "BBC World",
@@ -180,7 +180,7 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
       "count": 20,
-      "elapsed": 86.06
+      "elapsed": 157.16
     },
     {
       "name": "The Guardian World",
@@ -189,7 +189,7 @@
       "url": "https://www.theguardian.com/world/rss",
       "status": "ok",
       "count": 20,
-      "elapsed": 105.76
+      "elapsed": 165.34
     },
     {
       "name": "Al Jazeera",
@@ -198,7 +198,7 @@
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
       "count": 20,
-      "elapsed": 73.61
+      "elapsed": 151.99
     },
     {
       "name": "NYT World",
@@ -207,27 +207,25 @@
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "status": "ok",
       "count": 20,
-      "elapsed": 107.57
+      "elapsed": 179.12
     },
     {
       "name": "联合国新闻·中文",
       "block": "conflict",
       "type": "rss",
       "url": "https://news.un.org/feed/subscribe/zh/news/all/rss.xml",
-      "status": "failed",
-      "count": 0,
-      "elapsed": 0.12,
-      "message": "ValueError: 返回内容不是 XML 订阅源（疑似被反爬拦截或地址已变更）"
+      "status": "ok",
+      "count": 20,
+      "elapsed": 0.12
     },
     {
       "name": "ReliefWeb（联合国人道协调厅）",
       "block": "conflict",
       "type": "rss",
       "url": "https://reliefweb.int/updates/rss.xml",
-      "status": "failed",
-      "count": 0,
-      "elapsed": 0.22,
-      "message": "ValueError: 返回内容不是 XML 订阅源（疑似被反爬拦截或地址已变更）"
+      "status": "ok",
+      "count": 20,
+      "elapsed": 145.95
     },
     {
       "name": "Crisis Group",
@@ -236,7 +234,7 @@
       "url": "https://www.crisisgroup.org/rss.xml",
       "status": "ok",
       "count": 10,
-      "elapsed": 45.56
+      "elapsed": 82.99
     },
     {
       "name": "Defense News",
@@ -245,7 +243,7 @@
       "url": "https://www.defensenews.com/arc/outboundfeeds/rss/",
       "status": "ok",
       "count": 10,
-      "elapsed": 54.45
+      "elapsed": 69.77
     },
     {
       "name": "War on the Rocks",
@@ -254,7 +252,7 @@
       "url": "https://warontherocks.com/feed/",
       "status": "ok",
       "count": 15,
-      "elapsed": 57.6
+      "elapsed": 97.44
     },
     {
       "name": "Google News·地缘冲突",
@@ -263,7 +261,7 @@
       "url": "https://news.google.com/rss/search?q=%E5%9C%B0%E7%BC%98%E5%86%B2%E7%AA%81%20OR%20%E6%88%98%E4%BA%89%20when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "status": "ok",
       "count": 20,
-      "elapsed": 0.41
+      "elapsed": 0.44
     },
     {
       "name": "Google News·中东局势",
@@ -272,7 +270,7 @@
       "url": "https://news.google.com/rss/search?q=%E4%B8%AD%E4%B8%9C%20%E5%B1%80%E5%8A%BF&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "status": "ok",
       "count": 15,
-      "elapsed": 0.4
+      "elapsed": 0.5
     },
     {
       "name": "Hacker News",
@@ -281,7 +279,7 @@
       "url": "https://hnrss.org/frontpage",
       "status": "ok",
       "count": 20,
-      "elapsed": 67.23
+      "elapsed": 83.3
     },
     {
       "name": "TechCrunch",
@@ -290,7 +288,7 @@
       "url": "https://techcrunch.com/feed/",
       "status": "ok",
       "count": 20,
-      "elapsed": 54.35
+      "elapsed": 49.43
     },
     {
       "name": "The Verge",
@@ -299,7 +297,7 @@
       "url": "https://www.theverge.com/rss/index.xml",
       "status": "ok",
       "count": 10,
-      "elapsed": 42.18
+      "elapsed": 44.15
     },
     {
       "name": "Ars Technica",
@@ -308,7 +306,7 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "status": "ok",
       "count": 20,
-      "elapsed": 36.77
+      "elapsed": 41.08
     },
     {
       "name": "量子位",
@@ -317,7 +315,7 @@
       "url": "https://www.qbitai.com/feed",
       "status": "ok",
       "count": 10,
-      "elapsed": 7.51
+      "elapsed": 6.68
     },
     {
       "name": "雷峰网",
@@ -326,7 +324,7 @@
       "url": "https://www.leiphone.com/feed",
       "status": "ok",
       "count": 20,
-      "elapsed": 3.27
+      "elapsed": 4.92
     },
     {
       "name": "Oddity Central",
@@ -335,7 +333,7 @@
       "url": "https://www.odditycentral.com/feed",
       "status": "failed",
       "count": 0,
-      "elapsed": 1.04,
+      "elapsed": 0.39,
       "message": "ValueError: 返回内容不是 XML 订阅源（疑似被反爬拦截或地址已变更）"
     },
     {
@@ -345,7 +343,7 @@
       "url": "https://www.atlasobscura.com/feeds/latest",
       "status": "ok",
       "count": 20,
-      "elapsed": 23.03
+      "elapsed": 28.68
     },
     {
       "name": "Boing Boing",
@@ -354,7 +352,7 @@
       "url": "https://boingboing.net/feed",
       "status": "ok",
       "count": 20,
-      "elapsed": 22.37
+      "elapsed": 26.74
     },
     {
       "name": "百度热搜",
@@ -363,7 +361,7 @@
       "url": "https://top.baidu.com/board?tab=realtime",
       "status": "ok",
       "count": 30,
-      "elapsed": 3.86
+      "elapsed": 2.17
     },
     {
       "name": "今日头条热榜",
@@ -372,7 +370,7 @@
       "url": "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc",
       "status": "ok",
       "count": 30,
-      "elapsed": 1.66
+      "elapsed": 0.92
     },
     {
       "name": "B站热搜",
@@ -381,7 +379,7 @@
       "url": "https://api.bilibili.com/x/web-interface/search/square?limit=30",
       "status": "ok",
       "count": 30,
-      "elapsed": 0.29
+      "elapsed": 0.52
     }
   ]
 }
